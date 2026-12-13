@@ -1,0 +1,14 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://healthaffairs.org.minweb.test/content/forefront/why-physician-shortage-estimates-differ
+title: Why physician shortage estimates differ so widely
+published: 2026-05-02
+---
+Health Affairs Forefront. May 2, 2026.
+Two federal and professional projections now describe the same national physician shortage in very different terms. The AAMC projects a shortage of up to 86,000 physicians by 2036, while HRSA's National Center for Health Workforce Analysis projects a shortage of 139,940 full-time equivalent physicians in 2036.
+
+The gap comes largely from method. HRSA counts full-time equivalents and measures demand at current care levels, while the AAMC reports a range of scenarios, including ones in which advanced practice providers take on more care. Neither number is wrong, but planners should not treat them as interchangeable.
+
+For hospital workforce planning, the authors recommend using HRSA's specialty and state detail for local gaps and the AAMC range for national context.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

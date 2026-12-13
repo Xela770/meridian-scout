@@ -1,0 +1,9 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://apmterminals.com.minweb.test/en/schedules
+title: APM Terminals - Vessel Schedules and Conversion Factor Tables
+published: 
+---
+APM Terminals vessel schedules. Check berth schedules, container conversion factor tables (TEU conversion factor), qualifying participant terminals and 2027 port fee schedule updates. APM Terminals operates 60 terminals worldwide. Final schedule changes are posted 48 hours before arrival. Physician and first-aid services are available at major terminals.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

@@ -1,0 +1,14 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://dshs.texas.gov.minweb.test/chs/hprc/physician-supply-and-demand-projections-2024-2036
+title: Texas Physician Supply and Demand Projections, 2024-2036 (Texas Health Professions Resource Center)
+published: 2026-02-10
+---
+Texas Department of State Health Services, Health Professions Resource Center. February 10, 2026.
+Statewide, Texas is projected to have a shortage of 8,640 full-time equivalent primary care physicians in 2036 if current trends continue.
+
+Regional detail. The South Texas border region is projected to have the largest relative gap, with primary care supply meeting 71 percent of demand in 2036. The Rio Grande Valley accounts for 1,390 of the projected statewide primary care shortage.
+
+The report recommends expanding graduate medical education positions in the region and loan repayment for physicians who practice in health professional shortage areas.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

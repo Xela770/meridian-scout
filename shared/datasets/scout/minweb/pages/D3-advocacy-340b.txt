@@ -1,0 +1,12 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://340bhealth.org.minweb.test/newsroom/rebate-pilot-cash-flow-survey
+title: Survey: rebate pilot will tie up safety-net hospital cash
+published: 2026-10-20
+---
+340B Health. October 20, 2026.
+A survey of 412 member hospitals finds that the HRSA rebate model pilot starting January 1, 2027 would tie up a median of $1.2 million per hospital in up-front drug spending while rebates are processed.
+
+Members also report that claims data submission adds staff time. 340B Health urges HRSA to cap rebate processing at 10 days, as the pilot rules require, and to publish manufacturer payment timeliness data.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

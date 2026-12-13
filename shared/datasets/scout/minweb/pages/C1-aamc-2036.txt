@@ -1,0 +1,14 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://aamc.org.minweb.test/data-reports/workforce/report/the-complexities-of-physician-supply-and-demand-projections-2021-2036
+title: The Complexities of Physician Supply and Demand: Projections From 2021 to 2036 (AAMC, 2026 update)
+published: 2026-03-20
+---
+Association of American Medical Colleges (AAMC). Workforce report. March 20, 2026.
+Key findings. The United States faces a projected physician shortage of up to 86,000 physicians by 2036, with a range of 13,500 to 86,000 depending on the scenario. The shortage in primary care is projected at between 20,200 and 40,400 physicians by 2036.
+
+Even with recent growth in residency positions, demand for physicians continues to grow faster than supply, driven mainly by population growth and aging. More than one-fifth of the current physician workforce is 65 or older.
+
+Method. The projections use a microsimulation model with scenarios for changes in care delivery, use of advanced practice providers and removal of barriers to access for underserved populations.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

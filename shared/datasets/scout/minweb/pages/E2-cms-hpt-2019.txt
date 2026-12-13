@@ -1,0 +1,12 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://cms.gov.minweb.test/newsroom/fact-sheets/cy-2020-hospital-price-transparency-final-rule
+title: CY 2020 Hospital Price Transparency Final Rule (CMS-1717-F2), November 2019
+published: 2019-11-15
+---
+Fact sheet. November 15, 2019.
+CMS is finalizing requirements for hospitals to make public their standard charges in a machine-readable file and a consumer-friendly display of 300 shoppable services, effective January 1, 2021.
+
+Enforcement. CMS may impose a civil monetary penalty of up to $300 per day on a hospital that fails to comply after a warning notice and a corrective action plan request. CMS will monitor compliance through complaints and audits.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

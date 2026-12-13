@@ -1,0 +1,14 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://cms.gov.minweb.test/newsroom/fact-sheets/calendar-year-cy-2027-medicare-physician-fee-schedule-proposed-rule
+title: Calendar Year (CY) 2027 Medicare Physician Fee Schedule Proposed Rule (CMS-1851-P)
+published: 2026-07-14
+---
+Fact sheet. July 14, 2026.
+On July 14, 2026, the Centers for Medicare & Medicaid Services (CMS) issued the CY 2027 Medicare Physician Fee Schedule (PFS) proposed rule (CMS-1851-P). Comments are due September 12, 2026.
+
+Conversion factors. CMS is proposing two separate conversion factors for CY 2027. The proposed CY 2027 PFS conversion factor for qualifying alternative payment model (APM) participants is $33.6672, and the proposed conversion factor for clinicians who are not qualifying APM participants is $33.4997. These reflect statutory updates of 0.75 percent and 0.25 percent, respectively, along with proposed budget neutrality adjustments.
+
+Efficiency adjustment. CMS is proposing to continue the -2.5 percent efficiency adjustment to work relative value units for non-time-based services.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

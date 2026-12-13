@@ -1,0 +1,9 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://portal.cms.gov.minweb.test/portal/login
+title: CMS Enterprise Portal - Sign In
+published: 
+---
+CMS Enterprise Portal. Sign in to continue. Enter your user ID and password. Forgot user ID? Forgot password? New user registration. Access applications for hospital outpatient quality reporting, physician fee schedule look-up, 340B and price transparency submissions.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

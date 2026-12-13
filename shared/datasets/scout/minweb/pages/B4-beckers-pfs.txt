@@ -1,0 +1,16 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://beckershospitalreview.com.minweb.test/finance/cms-final-physician-pay-rule-2027-conversion-factor.html
+title: CMS final physician pay rule for 2027: 5 things to know
+published: 2026-11-02
+---
+Becker's Hospital Review. November 2, 2026.
+CMS released its calendar year 2027 physician fee schedule final rule on Nov. 1. Here are five things to know.
+
+1. The conversion factor for clinicians who are not qualifying APM participants is $33.4165, and $33.5841 for qualifying APM participants.
+2. Both are slightly below the July proposal because of budget neutrality adjustments.
+3. The 2.5% efficiency adjustment to non-time-based services continues.
+4. The American Medical Association said the update falls far short of practice cost inflation and urged Congress to tie physician pay to the Medicare Economic Index.
+5. The rule takes effect Jan. 1, 2027.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

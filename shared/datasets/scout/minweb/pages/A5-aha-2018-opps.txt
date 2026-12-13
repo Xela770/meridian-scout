@@ -1,0 +1,14 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://aha.org.minweb.test/news/headline/2018-11-02-opps-final-rule-cms-phases-clinic-visit-cuts
+title: In OPPS final rule, CMS phases in clinic visit cuts (2018)
+published: 2018-11-02
+---
+AHA News. November 2, 2018.
+The Centers for Medicare & Medicaid Services today released its calendar year 2019 outpatient prospective payment system final rule, which increases OPPS payment rates by 1.35 percent in 2019.
+
+The rule finalizes a policy to phase in, over two years, a site-neutral payment reduction for clinic visits furnished at excepted off-campus provider-based departments, paying 70 percent of the OPPS rate in 2019 and 40 percent in 2020. CMS estimates the policy will reduce spending by $380 million in 2019.
+
+AHA said it is disappointed that CMS finalized the cuts and that it will consider all options, including litigation.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

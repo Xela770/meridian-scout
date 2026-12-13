@@ -1,0 +1,14 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://hrsa.gov.minweb.test/opa/340b-rebate-model-pilot-program
+title: 340B Rebate Model Pilot Program (HRSA Office of Pharmacy Affairs)
+published: 2026-09-30
+---
+Health Resources and Services Administration, Office of Pharmacy Affairs. Updated September 30, 2026.
+HRSA has approved rebate model plans from nine drug manufacturers to participate in the 340B Rebate Model Pilot Program. The pilot begins January 1, 2027 and runs for one year.
+
+Under the pilot, covered entities buy the ten drugs selected for the Medicare Drug Price Negotiation Program at the wholesale price and submit claims data to receive the 340B discount as a rebate. Manufacturers must pay rebates within 10 calendar days of a valid claim.
+
+HRSA will evaluate the pilot's effect on covered entity cash flow and on duplicate discounts before deciding whether to extend rebate models to other drugs.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

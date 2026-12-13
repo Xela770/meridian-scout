@@ -1,0 +1,18 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://cms.gov.minweb.test/newsroom/fact-sheets/calendar-year-2027-hospital-outpatient-prospective-payment-system-opps-final-rule
+title: Calendar Year (CY) 2027 Hospital Outpatient Prospective Payment System (OPPS) and Ambulatory Surgical Center Final Rule (CMS-1850-F)
+published: 2026-11-02
+---
+Fact sheet. November 2, 2026.
+On November 2, 2026, the Centers for Medicare & Medicaid Services (CMS) issued the CY 2027 Hospital Outpatient Prospective Payment System (OPPS) and Ambulatory Surgical Center (ASC) final rule (CMS-1850-F). The rule takes effect January 1, 2027.
+
+Payment update. CMS is finalizing an OPPS payment rate update of 2.6 percent for CY 2027 for hospitals that meet applicable quality reporting requirements. This reflects a hospital market basket increase of 3.3 percent reduced by a productivity adjustment of 0.7 percentage point.
+
+Site-neutral payment for imaging. CMS is finalizing a policy to pay for imaging services furnished in excepted off-campus provider-based hospital outpatient departments at a site-neutral rate, but with a two-year phase-in rather than the immediate change that was proposed. For CY 2027, these imaging services will be paid at 70 percent of the OPPS rate. For CY 2028 and later years, payment will be 40 percent of the OPPS rate, equal to the Physician Fee Schedule-equivalent rate. CMS estimates the policy will reduce Medicare spending by $290 million in CY 2027.
+
+Rural exemption. Rural sole community hospitals are exempt from the site-neutral imaging policy, as proposed.
+
+Hospital price transparency. CMS is finalizing a requirement that hospitals attest to the accuracy and completeness of their machine-readable files beginning January 1, 2027.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

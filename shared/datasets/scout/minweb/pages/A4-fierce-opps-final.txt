@@ -1,0 +1,16 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://fiercehealthcare.com.minweb.test/finance/cms-finalizes-2027-outpatient-rule-imaging-site-neutral-phase-in
+title: CMS finalizes 2027 outpatient rule, softens imaging site-neutral cut with phase-in
+published: 2026-11-03
+---
+Fierce Healthcare. Finance. November 3, 2026.
+Hospitals will see a 2.6% increase in outpatient payment rates next year under the calendar year 2027 Hospital Outpatient Prospective Payment System (OPPS) final rule that CMS released Monday, slightly above the 2.4% the agency proposed in July.
+
+The bigger change is for imaging. CMS will pay off-campus hospital outpatient departments a site-neutral rate for imaging, but the cut will be phased in over two years: 70% of the OPPS rate in 2027 and 40% starting in 2028. The July proposal would have moved straight to 40% in 2027.
+
+CMS now estimates the imaging policy will save Medicare $290 million in 2027, down from the $460 million it projected for the proposal. The American Hospital Association said the phase-in gives hospitals "time to adjust" but still called the policy a cut that will hit imaging access in communities that rely on outpatient departments.
+
+Rural sole community hospitals remain exempt.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

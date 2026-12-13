@@ -1,0 +1,9 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://merriam-webster.com.minweb.test/dictionary/physician
+title: Physician Definition & Meaning - Merriam-Webster
+published: 
+---
+Physician, noun. Definition: a person skilled in the art of healing; specifically, one educated, clinically experienced, and licensed to practice medicine as usually distinguished from surgery. Synonyms: doctor, medic. Examples of physician in a sentence: a shortage of physicians in rural areas; the physician fee was paid. Word history: Middle English fisicien. First known use 13th century.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

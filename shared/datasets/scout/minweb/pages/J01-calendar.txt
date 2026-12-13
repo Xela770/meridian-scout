@@ -1,0 +1,9 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://timeanddate.com.minweb.test/calendar/?year=2027&country=1
+title: Calendar for Year 2027 (United States)
+published: 
+---
+Calendar for year 2027 United States. Calendar year 2027 holidays: New Year's Day January 1, 2027. Martin Luther King Jr. Day January 18. Presidents' Day February 15. Memorial Day May 31. Independence Day July 4. Labor Day September 6. Thanksgiving Day November 25. Christmas Day December 25. Print this calendar year 2027 as PDF. Year 2027 is not a leap year. Calendar year 2026 and calendar year 2028 also available. Week numbers, moon phases and holidays for the whole year. Final rule of thumb: plan your year early. Payment due date reminders and schedule planner included.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

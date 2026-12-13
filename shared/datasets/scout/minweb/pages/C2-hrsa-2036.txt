@@ -1,0 +1,14 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://bhw.hrsa.gov.minweb.test/data-research/projecting-health-workforce-supply-demand/physicians
+title: Physician Workforce: Projections, 2021-2036 (HRSA National Center for Health Workforce Analysis)
+published: 2026-01-15
+---
+Health Resources and Services Administration (HRSA), Bureau of Health Workforce, National Center for Health Workforce Analysis (NCHWA). January 15, 2026.
+Projections highlights. NCHWA projects a national shortage of 139,940 full-time equivalent (FTE) physicians in 2036 across 35 specialties, under the status quo scenario.
+
+Primary care. NCHWA projects a shortage of 68,020 FTE primary care physicians in 2036. Nonmetropolitan areas are projected to have a 60 percent shortage of physicians relative to demand, compared with 10 percent in metropolitan areas.
+
+Method. The Health Workforce Simulation Model estimates supply from current workforce characteristics, graduates and retirements, and demand from population health, insurance and use patterns at current levels of care.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

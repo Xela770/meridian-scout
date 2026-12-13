@@ -1,0 +1,14 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://aamc.org.minweb.test/news-insights/press-releases/new-findings-confirm-predictions-physician-shortage-2019
+title: New findings confirm predictions on physician shortage (2019)
+published: 2019-04-23
+---
+AAMC press release. April 23, 2019.
+The United States will see a shortage of up to nearly 122,000 physicians by 2032 as demand for physicians continues to grow faster than supply, according to new data published today by the Association of American Medical Colleges (AAMC).
+
+The projected shortfall ranges from 46,900 to 121,900 physicians in 2032. Primary care shortages are projected to be between 21,100 and 55,200 physicians.
+
+The AAMC calls for a multipronged approach, including an increase of 3,000 Medicare-supported residency positions per year over five years.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

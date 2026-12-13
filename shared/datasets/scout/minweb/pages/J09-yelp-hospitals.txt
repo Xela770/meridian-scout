@@ -1,0 +1,9 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://yelp.com.minweb.test/search?find_desc=hospitals&find_loc=Seattle
+title: Top 10 Best Hospitals near Seattle, WA - Yelp
+published: 
+---
+Top 10 best hospitals near Seattle, Washington. Read reviews of hospital outpatient departments, emergency rooms and imaging centers. Ratings for physicians, wait times and price. Hospital A: 3.5 stars, 212 reviews. Hospital B: 4 stars. Outpatient imaging center: open now. Final rankings updated 2027.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

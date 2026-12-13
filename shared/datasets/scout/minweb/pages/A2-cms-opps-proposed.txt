@@ -1,0 +1,18 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://cms.gov.minweb.test/newsroom/fact-sheets/calendar-year-2027-hospital-outpatient-prospective-payment-system-opps-proposed-rule
+title: Calendar Year (CY) 2027 Hospital Outpatient Prospective Payment System (OPPS) and Ambulatory Surgical Center Proposed Rule (CMS-1850-P)
+published: 2026-07-15
+---
+Fact sheet. July 15, 2026.
+On July 15, 2026, the Centers for Medicare & Medicaid Services (CMS) issued the CY 2027 Hospital Outpatient Prospective Payment System (OPPS) and Ambulatory Surgical Center (ASC) proposed rule (CMS-1850-P). Comments are due September 10, 2026.
+
+Payment update. CMS is proposing an OPPS payment rate update of 2.4 percent for CY 2027 for hospitals that meet applicable quality reporting requirements, based on a projected market basket increase of 3.2 percent reduced by a productivity adjustment of 0.8 percentage point.
+
+Site-neutral payment for imaging. CMS is proposing to pay for imaging services furnished in excepted off-campus provider-based hospital outpatient departments at 40 percent of the OPPS rate beginning January 1, 2027, equal to the Physician Fee Schedule-equivalent rate, with no phase-in. CMS estimates the proposal would reduce Medicare spending by $460 million in CY 2027.
+
+Rural exemption. CMS is proposing to exempt rural sole community hospitals from the site-neutral imaging policy.
+
+CMS will respond to public comments in the final rule, expected in early November 2026.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

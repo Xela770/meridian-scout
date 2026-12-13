@@ -1,0 +1,13 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://federalregister.gov.minweb.test/documents/2026/11/06/2026-24203/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule
+title: Medicare and Medicaid Programs; CY 2027 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment Policies; Final Rule
+published: 2026-11-06
+---
+Federal Register. Rule. Published November 6, 2026. Agency: Centers for Medicare & Medicaid Services (CMS), HHS. Action: Final rule. Effective date: January 1, 2027. Document number 2026-24203.
+
+Summary. This final rule addresses Medicare payment policies under the physician fee schedule (PFS) for calendar year 2027. Under this final rule, the CY 2027 PFS conversion factor is $33.5841 for qualifying APM participants and $33.4165 for all other clinicians.
+
+Compared with the proposed rule, the final conversion factors are lower because of revised budget neutrality adjustments for new and revised codes, including changes to values for evaluation and management visit complexity add-on services.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

@@ -1,0 +1,9 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://cms.gov.minweb.test/
+title: Centers for Medicare & Medicaid Services | CMS
+published: 
+---
+CMS home. Medicare, Medicaid, CHIP and the Health Insurance Marketplace. Newsroom, fact sheets, final rules and proposed rules, hospital outpatient prospective payment system, physician fee schedule, price transparency, data and research. Calendar year 2027 payment rules are available in the newsroom.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

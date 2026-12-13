@@ -1,0 +1,11 @@
+ref,input_usd_per_mtok,output_usd_per_mtok,cache_read_usd_per_mtok,vision,tools,notes
+anthropic:claude-opus-5-5,4.00,20.00,0.20,yes,yes,Anthropic list price checked 2026-12-10 (cache read rechecked)
+anthropic:claude-sonnet-5-5,2.00,10.00,0.10,yes,yes,Anthropic list price checked 2026-12-10 (cache read rechecked)
+anthropic:claude-haiku-5-5,0.10,0.50,0.01,yes,yes,Anthropic list price checked 2026-12-10 (cache read rechecked)
+bedrock:global.anthropic.claude-opus-5-5,4.00,20.00,0.20,yes,yes,global endpoint = list price; us./eu. prefixes cost 10% more
+bedrock:global.anthropic.claude-sonnet-5-5,2.00,10.00,0.10,yes,yes,
+bedrock:global.anthropic.claude-haiku-5-5,0.10,0.50,0.01,yes,yes,
+together:deepseek-ai/DeepSeek-V4.1-Flash,0.375,1.50,0.0075,yes,yes,Together AI serverless list price checked 2026-12-10; US ZDR host. US geo-pinned variant costs 0.375/1.50
+ergo:global.amazon.ergo-1.0,1.00,3.00,0.03,no,yes,Amazon Ergo on Bedrock global list price checked 2026-12-12
+openrouter:*,reported,reported,,yes,yes,OpenRouter returns the real cost per call; vision/tools depend on the model you pick
+local:*,0,0,0,no,yes,a model on Alex's own PC (e.g. 770) via MHP_ENDPOINT_LOCAL_*; free

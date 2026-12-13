@@ -1,0 +1,9 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://medicare.gov.minweb.test/
+title: Medicare.gov: the official U.S. government site for Medicare
+published: 
+---
+Welcome to Medicare. Find health and drug plans, compare hospitals and physicians, check what Medicare covers, and sign up. Medicare physician fee schedule, hospital outpatient payment, 340B, price transparency and more information for people with Medicare. Log in to your Medicare account. Plan compare tool for 2027 coverage.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

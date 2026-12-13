@@ -1,0 +1,14 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://healthcaredive.com.minweb.test/news/cms-price-transparency-penalties-52-hospitals/
+title: CMS has fined 52 hospitals for price transparency violations
+published: 2026-06-12
+---
+Healthcare Dive. June 12, 2026.
+CMS has imposed civil monetary penalties on 52 hospitals since price transparency rules took effect in 2021, according to updated enforcement data the agency posted this week.
+
+Large hospitals can face fines of up to $2 million a year, after CMS raised penalties in 2022 from the original maximum of $300 a day. The agency has also sent 1,140 warning notices.
+
+Starting in 2027, hospitals must attest that their price files are accurate and complete.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

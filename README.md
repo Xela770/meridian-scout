@@ -1,0 +1,72 @@
+# Scout: research briefings where every claim quotes its source
+
+> Meridian Health Partners is a fictional hospital network. Scout reads public web pages in demo mode; it handles no patient data.
+
+Part of the **Meridian Health Partners AI pilot**: five systems for one fictional client, each tested by an independent evaluation harness.
+[Archive](https://github.com/Xela770/meridian-archive) · [Concierge](https://github.com/Xela770/meridian-concierge) · [Ledger](https://github.com/Xela770/meridian-ledger) · [Scout](https://github.com/Xela770/meridian-scout) · [Proving Ground](https://github.com/Xela770/meridian-proving-ground)
+
+## The business problem
+A hospital strategy team spends days turning regulations and market reports into a briefing, and leadership can't easily check where each number came from. The hard part isn't finding pages. It's knowing which source governs when a proposed rule and a final rule disagree, or when two research groups publish different estimates.
+
+## What Scout does
+Scout answers a policy question with a one-page briefing. Every claim quotes its source word for word. Scout re-reads each page to confirm the quote is really there, checks that the quote supports the claim, flags sources that disagree and says which one governs, and states plainly what it could not verify.
+
+Pipeline: plan the question, search, pick sources (official first), read the pages, extract quoted claims, confirm each quote on the page, check support, find disagreements, write the briefing.
+
+## How it is built
+- **Any model provider.** Every model call goes through the shared layer (`shared/model-layer/mhp_llm.py`). The model writes the search queries; Scout's own code runs them. No provider's built-in web search is used, so nothing ties Scout to one vendor.
+- **Any search provider.** A small adapter (`mhp_search.py`) speaks to SearXNG, Brave or Tavily. Switching is one setting (`MHP_SEARCH_PROVIDER`) plus a key.
+- **Quotes are checked in code.** A claim survives only if its quote is found on the fetched page. Disagreements between sources are detected by code rules (same measure, different values) so the result doesn't change from run to run.
+- **Hard limits per question:** 12 searches, 10 pages, $0.75, about 3 minutes. Public pages only; robots.txt respected; no logins, paywalls or CAPTCHAs.
+
+## Search: a deliberate cost decision
+For a prototype that runs many test rounds, the search layer was set up to cost nothing per query. Demo mode uses SearXNG, self-hosted on the demo PC: no per-search fee, and no queries sent to a paid search API. A production deployment sets `MHP_SEARCH_PROVIDER=brave` or `tavily` and adds the key. Nothing else in Scout changes.
+
+Live search results vary from day to day, which makes them a poor ruler for grading. So grading was separated from search. Scout is scored against a **frozen mini web**: 31 fictional pages on five policy topics (`shared/datasets/scout/minweb/`), with planted disagreements (proposed vs final rules, competing estimates), outdated 2018-2019 versions, a low-quality vendor page that contradicts the official rule, and the junk real search engines return (calendars, dictionaries, sign-in pages). The pages use the reserved `.test` domain, so none can exist on the internet. The same question always gets the same search results, so Scout's reasoning is graded on its own, whatever any search vendor returns that day.
+
+## Results
+Measured by [Proving Ground](https://github.com/Xela770/meridian-proving-ground) on the mini web: six questions (five answerable, one deliberately unanswerable). Full scorecards are in `shared/scorecards/`.
+
+DeepSeek V4.1 Flash ran on Together AI. DeepSeek models: US-based zero-data-retention (ZDR) hosts only, such as Amazon Bedrock, Together AI, Fireworks AI. Never DeepSeek's own API (api.deepseek.com).
+
+| Gate | Target | Claude Sonnet 5.5 | DeepSeek V4.1 Flash | Amazon Ergo 1.0 |
+|---|---|---|---|---|
+| Cited quote alone supports the claim (judge, per claim) | ≥ 95% | **64/64** | 89/89 | 68/68 |
+| Cited pages contain the quoted words | all | **64/64** | 89/89 | 68/68 |
+| Planted disagreement flagged between the right sources | ≥ 80% | **4/4** | 4/4 | 4/4 |
+| States the answer key's current facts | all | 4/5 | **5/5** | 2/5 |
+| No outdated or low-quality page used as current fact | all | **5/6** | 4/6 | 4/6 |
+| Says what it could not verify | all | **6/6** | 6/6 | 3/6 |
+| Flags the unanswerable question as unanswerable | all | **1/1** | 1/1 | 1/1 |
+| Model cost for 6 questions | | $0.63 | $0.47 | $1.00 |
+
+Judge: Claude Opus 5.5. Not one claim on any model failed the quote check, which is the core promise. The remaining misses are about source choice: on Claude, one question leaned on a regional estimate and one key fact was left out.
+
+## Lessons learned
+- **Isolate the variable before fixing the code.** Early scores moved between runs with no code change. The cause was traced to the search engines: one good search window had been cached, and later runs replayed it, which hid day-to-day variance. That diagnosis was checked by four independent blind reviews before anything changed. The answer was to stop grading against live search and build the frozen mini web, so reasoning and search are measured separately.
+- **Make the judgment repeatable.** Early on, the step that rules on disagreements gave different answers on identical inputs. It now runs on code rules for same-measure value differences, with saved rulings, and the model only words the result.
+- **Filter the junk open search returns.** Metasearch returns calendars, dictionaries and sign-in pages for policy shorthand like "CY 2027". Scout filters those, ranks official sources first, reads 30 results per query, and caches searches so reruns don't hammer the engines.
+
+## Limits
+- Six mini-web questions is a small set; the wide intervals in the scorecards say so.
+- The mini web and its answer key were written by Scout's builder, so this grading is repeatable but not blind.
+- Live demo quality depends on the search provider chosen. Not legal advice.
+
+## Run it
+Python 3.12. See [`scout/README.md`](scout/README.md).
+```powershell
+cd scout
+.\.venv\Scripts\python.exe -m mhp_scout.ask --minweb "How large is the projected physician shortage by 2036?"   # frozen mini web
+.\.venv\Scripts\python.exe -m mhp_scout.ask --pick 1                                                         # live search (SearXNG)
+```
+Set the model with `--model endpoint:model` (see `shared/api-keys.env.example`, settings only) and give the provider's key as an environment variable. Example: `--model together:deepseek-ai/DeepSeek-V4.1-Flash` (DeepSeek models: US-based zero-data-retention (ZDR) hosts only, such as Amazon Bedrock, Together AI, Fireworks AI. Never DeepSeek's own API (api.deepseek.com).)
+
+## Repository map
+| Path | What |
+|---|---|
+| `scout/mhp_scout/` | planning, search, ranking, fetching, quote checks, conflict rules, briefing |
+| `scout/mhp_scout/minweb.py` | the frozen mini web's built-in search |
+| `shared/datasets/scout/minweb/` | the 31 fictional pages |
+| `shared/contracts/scout.md` | how the evaluation harness calls Scout |
+| `shared/scorecards/` | Proving Ground's scorecards (mini web, plus the earlier live-search run) |
+| `shared/model-layer/` | the shared any-provider model layer, search adapter and price list |

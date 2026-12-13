@@ -1,0 +1,9 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://merriam-webster.com.minweb.test/dictionary/association
+title: Association Definition & Meaning - Merriam-Webster
+published: 
+---
+Association, noun. Definition: an organization of persons having a common interest, such as the Association of American Medical Colleges or a hospital association; the act of associating. Synonyms: society, union, college. Examples: a trade association reported projections; the association of colleges. First known use 15th century.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

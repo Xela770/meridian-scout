@@ -1,0 +1,14 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://cms.gov.minweb.test/priorities/key-initiatives/hospital-price-transparency/enforcement-actions
+title: Hospital Price Transparency: Enforcement Actions (CMS)
+published: 2026-06-10
+---
+Centers for Medicare & Medicaid Services. Hospital Price Transparency. Updated June 10, 2026.
+Civil monetary penalties. For a hospital with more than 30 beds, the maximum civil monetary penalty is $10 per bed per day, not to exceed $5,500 per day, or more than $2,000,000 per hospital per year. Hospitals with 30 or fewer beds face a maximum penalty of $300 per day.
+
+Enforcement to date. Since January 1, 2021, CMS has sent 1,140 warning notices, requested 610 corrective action plans and imposed 52 civil monetary penalties on hospitals that did not comply.
+
+Beginning January 1, 2027, hospitals must attest to the accuracy and completeness of their machine-readable files and name a senior official responsible for the data.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]

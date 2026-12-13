@@ -1,0 +1,14 @@
+SYNTHETIC — NOT REAL PHI
+FICTIONAL TEST PAGE - written for this project; not a real publication of any organization named here
+url: https://healthcaredive.com.minweb.test/news/hrsa-approves-340b-rebate-pilot-nine-manufacturers/
+title: HRSA approves 340B rebate pilot plans for nine drugmakers, starting January
+published: 2026-10-02
+---
+Healthcare Dive. October 2, 2026.
+HRSA has approved rebate plans from nine manufacturers for its 340B rebate model pilot, which starts Jan. 1, 2027 and will run for one year.
+
+The pilot covers the ten drugs selected for Medicare price negotiation. Hospitals will pay the full wholesale price up front and then receive the 340B discount as a rebate, which manufacturers must pay within 10 days of a valid claim.
+
+Hospital groups say the up-front cost will strain cash flow at safety-net hospitals, while manufacturers argue rebates will curb duplicate discounts.
+
+[Synthetic test page. Fictional content written for Scout's frozen grading corpus (Meridian Health Partners portfolio project). Not a real publication; the .test address cannot exist on the internet.]
