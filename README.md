@@ -8,6 +8,13 @@ Part of the **Meridian Health Partners AI pilot**: five systems for one fictiona
 ## The business problem
 A hospital strategy team spends days turning regulations and market reports into a briefing, and leadership can't easily check where each number came from. The hard part isn't finding pages. It's knowing which source governs when a proposed rule and a final rule disagree, or when two research groups publish different estimates.
 
+## Lessons learned
+Each lesson: what the AI coding agent did by default, and the human decision that steered or fixed it.
+
+- **It kept tuning against a moving target.** *Agent default:* when scores moved, the agent kept rewriting search queries and rerunning live searches, often enough that the search engines started rate-limiting it, and it read each change in score as the effect of its latest fix. *Human correction:* I rate-limited the testing (live runs at least 10 minutes apart, fixes batched) and isolated the variable. I found that one good search window had been cached and replayed, which hid day-to-day variance, and had that confirmed by four independent blind reviews. Then I separated grading from search entirely: the frozen mini web, so reasoning is scored the same way every time.
+- **It would have tied Scout to one vendor's search.** *Agent default:* the first design used a model provider's built-in web search. *Human correction:* I required that Scout run on any model provider. Scout now writes its own queries and runs them through a small adapter, so both the model and the search service are settings.
+- **Zero-cost search was a choice, not a compromise.** Paid search wasn't needed for a prototype that runs many test rounds, so I chose self-hosted search for the demo and kept paid search one setting away.
+
 ## What Scout does
 Scout answers a policy question with a one-page briefing. Every claim quotes its source word for word. Scout re-reads each page to confirm the quote is really there, checks that the quote supports the claim, flags sources that disagree and says which one governs, and states plainly what it could not verify.
 
@@ -41,11 +48,6 @@ DeepSeek V4.1 Flash ran on Together AI. DeepSeek models: US-based zero-data-rete
 | Model cost for 6 questions | | $0.63 | $0.47 | $1.00 |
 
 Judge: Claude Opus 5.5. Not one claim on any model failed the quote check, which is the core promise. The remaining misses are about source choice: on Claude, one question leaned on a regional estimate and one key fact was left out.
-
-## Lessons learned
-- **Isolate the variable before fixing the code.** Early scores moved between runs with no code change. The cause was traced to the search engines: one good search window had been cached, and later runs replayed it, which hid day-to-day variance. That diagnosis was checked by four independent blind reviews before anything changed. The answer was to stop grading against live search and build the frozen mini web, so reasoning and search are measured separately.
-- **Make the judgment repeatable.** Early on, the step that rules on disagreements gave different answers on identical inputs. It now runs on code rules for same-measure value differences, with saved rulings, and the model only words the result.
-- **Filter the junk open search returns.** Metasearch returns calendars, dictionaries and sign-in pages for policy shorthand like "CY 2027". Scout filters those, ranks official sources first, reads 30 results per query, and caches searches so reruns don't hammer the engines.
 
 ## Limits
 - Six mini-web questions is a small set; the wide intervals in the scorecards say so.
