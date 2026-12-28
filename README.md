@@ -47,7 +47,13 @@ DeepSeek V4.1 Flash ran on Together AI. DeepSeek models: US-based zero-data-rete
 | Flags the unanswerable question as unanswerable | all | **1/1** | 1/1 | 1/1 |
 | Model cost for 6 questions | | $0.63 | $0.47 | $1.00 |
 
-Judge: Claude Opus 5.5. Not one claim on any model failed the quote check, which is the core promise. The remaining misses are about source choice: on Claude, one question leaned on a regional estimate and one key fact was left out.
+Not one claim on any model failed the quote check, which is the core promise. The remaining misses are about source choice: on Claude, one question leaned on a regional estimate and one key fact was left out.
+
+**On live search, Scout did poorly.** In the live run on record, only one of three questions got a cited claim, and none of the three known disagreements between sources was flagged. The four claims it did make all carried a real quote. The [scorecard](shared/scorecards/scout.md) is included. The mini-web scores above say nothing about how well Scout finds pages on the open web.
+
+**Reading the scorecards.** A scorecard is headed FIX NEEDED unless every check passes, and TOO CLOSE TO CALL does not count as a pass. On Claude, two mini-web checks failed: key facts (4/5) and outdated or low-quality pages (5/6).
+
+**The judge** is Claude Opus 5.5. Its grading was never compared with a person's, so treat the row marked "judge" as unconfirmed. Code scored every other row.
 
 ## Limits
 - Six mini-web questions is a small set; the wide intervals in the scorecards say so.
