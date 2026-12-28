@@ -49,7 +49,7 @@ DeepSeek V4.1 Flash ran on Together AI. DeepSeek models: US-based zero-data-rete
 
 Not one claim on any model failed the quote check, which is the core promise. The remaining misses are about source choice: on Claude, one question leaned on a regional estimate and one key fact was left out.
 
-**On live search, Scout did poorly.** In the live run on record, only one of three questions got a cited claim, and none of the three known disagreements between sources was flagged. The four claims it did make all carried a real quote. The [scorecard](shared/scorecards/scout.md) is included. The mini-web scores above say nothing about how well Scout finds pages on the open web.
+**On live search, Scout did poorly.** In the live run on record, only one of three questions got a cited claim, and none of the three known disagreements between sources was flagged. The four claims it did make all carried a real quote. That run came before the conflict check was tightened, but the 0 of 3 stands: Scout flagged no conflicts at all, so a stricter check couldn't change it. All three mini-web runs came after, and use the tightened check, where a flag counts only if it cites both sides of the planted disagreement. The live-search check itself was never tightened: it still accepts any flag that contains an expected keyword. The [scorecard](shared/scorecards/scout.md) is included. The mini-web scores above say nothing about how well Scout finds pages on the open web.
 
 **Reading the scorecards.** A scorecard is headed FIX NEEDED unless every check passes, and TOO CLOSE TO CALL does not count as a pass. On Claude, two mini-web checks failed: key facts (4/5) and outdated or low-quality pages (5/6).
 
